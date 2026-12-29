@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>CAD Viewer</title>
-  <link rel="stylesheet" href="viewer.css?v=1.4.0">
+  <link rel="preload" href="vendor/occt-import-js.wasm" as="fetch" crossorigin>
+  <link rel="stylesheet" href="viewer.css?v=1.5.1">
 </head>
 <body>
   <div id="viewport"></div>
@@ -21,6 +22,20 @@
       <span><b>Z</b><strong id="size-z">—</strong></span>
       <em>mm</em>
     </div>
+    <div id="metrics" aria-label="表面积、重量与材质">
+      <button type="button" id="surface-area-btn" class="metric-chip" title="表面积（含孔洞内壁，点击复制）">
+        <strong id="surface-area">—</strong><em>cm²</em>
+      </button>
+      <button type="button" id="weight-btn" class="metric-chip" title="零件重量（选择材质后计算）">
+        <strong id="part-weight">—</strong><em>kg</em>
+      </button>
+      <div id="material-picker">
+        <button type="button" id="material-trigger" aria-haspopup="listbox" aria-expanded="false" title="选择零件材质">
+          <span id="material-label">选择材质</span><i class="caret" aria-hidden="true"></i>
+        </button>
+        <div id="material-menu" role="listbox" aria-label="零件材质列表" hidden></div>
+      </div>
+    </div>
     <div id="colors" aria-label="模型颜色">
       <button class="color-mode active" data-mode="gray">灰色</button>
       <button class="color-mode" data-mode="colorful">彩色</button>
@@ -33,7 +48,7 @@
   </div>
   <a id="author" href="https://github.com/chenzubao2015" target="_blank" rel="noopener noreferrer">@chenzubao2015</a>
 
-  <script src="vendor/occt-import-js.js?v=1.4.0"></script>
-  <script src="viewer.js?v=1.4.0"></script>
+  <script src="vendor/occt-import-js.js?v=1.5.1"></script>
+  <script src="viewer.js?v=1.5.1"></script>
 </body>
 </html>

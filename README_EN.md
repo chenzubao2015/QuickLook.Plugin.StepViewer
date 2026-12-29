@@ -12,6 +12,8 @@ An offline CAD preview plugin for [QuickLook](https://github.com/QL-Win/QuickLoo
 - Parses models locally with OpenCascade WebAssembly; files are never uploaded
 - Gray by default, with gray, per-face colorful, and dark material modes
 - Displays the original X, Y, and Z bounding-box dimensions in millimeters
+- Calculates total surface area (cm², including internal holes) asynchronously after first render
+- Estimates part weight (kg) on demand from 10 built-in machining material densities; click values to copy
 - Drag empty space to rotate the model in place
 - Drag the model to move it
 - Use the mouse wheel to scale it

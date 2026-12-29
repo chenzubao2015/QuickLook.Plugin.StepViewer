@@ -1,7 +1,7 @@
 {
   "name": "quicklook-plugin-stepviewer-assets",
   "private": true,
-  "version": "1.4.0",
+  "version": "1.5.1",
   "devDependencies": {
     "esbuild": "0.25.10",
     "occt-import-js": "0.0.23",
